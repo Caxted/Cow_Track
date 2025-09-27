@@ -131,15 +131,16 @@ class AppTheme {
     ),
 
     // Card theme with minimal elevation
-    cardTheme: CardTheme(
-      color: cardLight,
+    cardTheme: const CardThemeData(
+      color: AppTheme.cardLight, // or cardDark
       elevation: 1.0,
-      shadowColor: shadowLight,
+      shadowColor: AppTheme.shadowLight, // or shadowDark
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12.0),
+        borderRadius: BorderRadius.all(Radius.circular(12.0)),
       ),
-      margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+      margin: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
     ),
+
 
     // Bottom navigation optimized for large touch targets
     bottomNavigationBarTheme: BottomNavigationBarThemeData(
@@ -333,10 +334,10 @@ class AppTheme {
     ),
 
     // Tab bar theme
-    tabBarTheme: TabBarTheme(
-      labelColor: primaryLight,
-      unselectedLabelColor: textSecondaryLight,
-      indicatorColor: primaryLight,
+    tabBarTheme: TabBarThemeData(
+      labelColor: AppTheme.primaryLight, // or primaryDark
+      unselectedLabelColor: AppTheme.textSecondaryLight, // or textSecondaryDark
+      indicatorColor: AppTheme.primaryLight, // or primaryDark
       indicatorSize: TabBarIndicatorSize.label,
       labelStyle: GoogleFonts.inter(
         fontSize: 14,
@@ -347,6 +348,7 @@ class AppTheme {
         fontWeight: FontWeight.w400,
       ),
     ),
+
 
     // Tooltip theme
     tooltipTheme: TooltipThemeData(
@@ -379,21 +381,21 @@ class AppTheme {
     ),
 
     // Dialog theme
-    dialogTheme: DialogTheme(
-      backgroundColor: dialogLight,
+    dialogTheme: DialogThemeData(
+      backgroundColor: AppTheme.dialogLight, // or dialogDark
       elevation: 8.0,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16.0),
+        borderRadius: BorderRadius.all(Radius.circular(16.0)),
       ),
       titleTextStyle: GoogleFonts.inter(
         fontSize: 20,
         fontWeight: FontWeight.w600,
-        color: textPrimaryLight,
+        color: AppTheme.textPrimaryLight, // or textPrimaryDark
       ),
       contentTextStyle: GoogleFonts.inter(
         fontSize: 16,
         fontWeight: FontWeight.w400,
-        color: textPrimaryLight,
+        color: AppTheme.textPrimaryLight, // or textPrimaryDark
       ),
     ),
 
@@ -471,15 +473,16 @@ class AppTheme {
         size: 24,
       ),
     ),
-    cardTheme: CardTheme(
-      color: cardDark,
+    cardTheme: const CardThemeData(
+      color: AppTheme.cardDark,
       elevation: 1.0,
-      shadowColor: shadowDark,
+      shadowColor: AppTheme.shadowDark,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12.0),
+        borderRadius: BorderRadius.all(Radius.circular(12.0)),
       ),
-      margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+      margin: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
     ),
+
     bottomNavigationBarTheme: BottomNavigationBarThemeData(
       backgroundColor: surfaceDark,
       selectedItemColor: primaryDark,
@@ -649,10 +652,10 @@ class AppTheme {
         fontWeight: FontWeight.w500,
       ),
     ),
-    tabBarTheme: TabBarTheme(
-      labelColor: primaryDark,
-      unselectedLabelColor: textSecondaryDark,
-      indicatorColor: primaryDark,
+    tabBarTheme: TabBarThemeData(
+      labelColor: AppTheme.primaryDark,
+      unselectedLabelColor: AppTheme.textSecondaryDark,
+      indicatorColor: AppTheme.primaryDark,
       indicatorSize: TabBarIndicatorSize.label,
       labelStyle: GoogleFonts.inter(
         fontSize: 14,
@@ -663,6 +666,7 @@ class AppTheme {
         fontWeight: FontWeight.w400,
       ),
     ),
+
     tooltipTheme: TooltipThemeData(
       decoration: BoxDecoration(
         color: textPrimaryDark.withAlpha(230),
@@ -689,23 +693,24 @@ class AppTheme {
       ),
       elevation: 4.0,
     ),
-    dialogTheme: DialogTheme(
-      backgroundColor: dialogDark,
+    dialogTheme: DialogThemeData(
+      backgroundColor: AppTheme.dialogDark,
       elevation: 8.0,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16.0),
+        borderRadius: BorderRadius.all(Radius.circular(16.0)),
       ),
       titleTextStyle: GoogleFonts.inter(
         fontSize: 20,
         fontWeight: FontWeight.w600,
-        color: textPrimaryDark,
+        color: AppTheme.textPrimaryDark,
       ),
       contentTextStyle: GoogleFonts.inter(
         fontSize: 16,
         fontWeight: FontWeight.w400,
-        color: textPrimaryDark,
+        color: AppTheme.textPrimaryDark,
       ),
     ),
+
     bottomSheetTheme: const BottomSheetThemeData(
       backgroundColor: surfaceDark,
       elevation: 8.0,
